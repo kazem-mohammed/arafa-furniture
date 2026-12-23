@@ -21,6 +21,33 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<style>
+/* ---------- per-category galleries ---------- */
+.cat-block{margin-block-start:clamp(34px,4.5vw,60px)}
+.cat-block-head{
+  display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;
+  border-block-end:1px solid var(--line); padding-block-end:12px; margin-block-end:20px;
+}
+.cat-block-head h3{font-size:clamp(22px,2.4vw,30px); color:var(--navy)}
+.cat-block-head span{font-size:12.5px; color:var(--muted)}
+.cat-link{margin-inline-start:auto; font-size:13px; font-weight:700; color:var(--wood)}
+.cat-link:hover{color:var(--navy)}
+.spec{margin:0 !important; font-size:12.5px !important; color:var(--muted) !important}
+.price{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; margin-block-start:10px}
+.price s{color:var(--muted); font-size:13.5px; text-decoration-thickness:1.5px; text-decoration-color:rgba(93,106,119,.7)}
+.price b{font-family:var(--font-display); font-size:21px; color:var(--navy); line-height:1}
+.price .cur{font-size:12.5px; color:var(--muted)}
+.sample{font-size:10.5px; font-weight:700; color:var(--wood); background:var(--beige-soft); padding:2px 7px; border-radius:2px}
+@media (max-width:560px){
+  .products{grid-template-columns:repeat(2,1fr); gap:10px}
+  .card-body{padding:12px 12px 14px}
+  .card-body h3{font-size:15px}
+  .card-body p{font-size:12px}
+  .price b{font-size:17px}
+  .sample{display:none}
+  .card-cta{font-size:12px; margin-block-start:10px; padding-block-start:10px}
+}
+</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f2740'/%3E%3Ctext x='16' y='23' font-family='serif' font-size='18' fill='%23e4d6bd' text-anchor='middle'%3E%D8%B9%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
 {
@@ -229,113 +256,503 @@
     <div class="section-head">
       <div class="reveal">
         <div class="eyebrow">المعروضات</div>
-        <h2 class="section-title">من معروضات المعرض</h2>
-        <p class="lead">للتعريف بأنواع القطع المتاحة. الصور والأسماء هنا توضيحية، وتُستبدل بصور المعروضات الحقيقية وأسعارها بعد اعتمادها من المعرض.</p>
+        <h2 class="section-title">معروضات المعرض</h2>
+        <p class="lead">كل قسم وله معروضاته وصوره. الأسعار هنا تجريبية للعرض فقط — تُستبدل بأسعار المعرض الحقيقية، والسعر القديم يظهر مشطوبًا جنب السعر الحالي.</p>
       </div>
       <a class="btn btn-ghost reveal" data-d="1" href="https://wa.me/201226126344" target="_blank" rel="noopener">اسأل عن المتاح الآن</a>
     </div>
 
-    <div class="products">
+    <div class="cat-block reveal" data-catname="غرف نوم">
+      <div class="cat-block-head">
+        <h3>غرف نوم</h3>
+        <span>3 قطع</span>
+        <a class="cat-link js-wa" href="https://wa.me/201226126344" data-product="غرف نوم">اسأل عن المتاح في غرف نوم</a>
+      </div>
+      <div class="products">
       <article class="card reveal">
         <div class="card-media">
           <span class="tag">صورة توضيحية</span>
-          <img src="img/p-bed.webp" alt="غرفة نوم بتشطيب خشب داكن" loading="lazy" width="900" height="675">
+          <img src="img/p-bed.webp" alt="غرفة نوم بتشطيب خشب داكن — غرف نوم" loading="lazy" width="560" height="420">
         </div>
         <div class="card-body">
           <span class="card-cat">غرف نوم</span>
           <h3>غرفة نوم بتشطيب خشب داكن</h3>
-          <p>غرفة نوم كاملة بتشطيب خشبي داكن وإضاءة دافئة.</p>
+          <p>غرفة نوم كاملة بسرير كبير وتسريحة وإضاءة دافئة.</p>
+          <p class="spec">سرير ١٨٠×٢٠٠ مع تسريحة و٢ كومودينو.</p>
+          <div class="price"><s>11,000</s><b>10,000</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
           <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="غرفة نوم بتشطيب خشب داكن" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
             استفسر عن هذه القطعة
           </a>
         </div>
       </article>
-
       <article class="card reveal" data-d="1">
         <div class="card-media">
           <span class="tag">صورة توضيحية</span>
-          <img src="img/p-dining.webp" alt="طقم سفرة بطاولة خشب وكراسي" loading="lazy" width="900" height="675">
+          <img src="img/g-bed2.webp" alt="غرفة نوم حديثة بسرير مبطّن — غرف نوم" loading="lazy" width="560" height="420">
         </div>
         <div class="card-body">
-          <span class="card-cat">غرف سفرة</span>
-          <h3>طقم سفرة بطاولة خشب</h3>
-          <p>طاولة سفرة خشبية مع كراسي منسجمة، مناسبة للاستخدام اليومي.</p>
-          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="طقم سفرة بطاولة خشب" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+          <span class="card-cat">غرف نوم</span>
+          <h3>غرفة نوم حديثة بسرير مبطّن</h3>
+          <p>طقم غرفة نوم بتشطيب رمادي وإضاءة معلقة.</p>
+          <p class="spec">سرير ١٦٠×٢٠٠ ودولاب ٣ ضلفة.</p>
+          <div class="price"><s>13,500</s><b>12,400</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="غرفة نوم حديثة بسرير مبطّن" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
             استفسر عن هذه القطعة
           </a>
         </div>
       </article>
-
       <article class="card reveal" data-d="2">
         <div class="card-media">
           <span class="tag">صورة توضيحية</span>
-          <img src="img/p-chester.webp" alt="كنبة جلد تشيستر بنية داكنة" loading="lazy" width="900" height="675">
+          <img src="img/g-bed3.webp" alt="غرفة نوم بتشطيب رمادي — غرف نوم" loading="lazy" width="560" height="420">
         </div>
         <div class="card-body">
-          <span class="card-cat">مجالس</span>
-          <h3>كنبة جلد تشيستر</h3>
-          <p>كنبة جلد بتصميم كلاسيكي وتفاصيل كابيتونيه.</p>
-          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="كنبة جلد تشيستر" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+          <span class="card-cat">غرف نوم</span>
+          <h3>غرفة نوم بتشطيب رمادي</h3>
+          <p>غرفة نوم بتشطيب رمادي وإضاءة معلقة.</p>
+          <p class="spec">سرير ١٦٠×٢٠٠ وتسريحة.</p>
+          <div class="price"><s>9,200</s><b>8,400</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="غرفة نوم بتشطيب رمادي" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
             استفسر عن هذه القطعة
           </a>
         </div>
       </article>
+      </div>
+    </div>
 
+    <div class="cat-block reveal" data-catname="غرف سفرة">
+      <div class="cat-block-head">
+        <h3>غرف سفرة</h3>
+        <span>3 قطع</span>
+        <a class="cat-link js-wa" href="https://wa.me/201226126344" data-product="غرف سفرة">اسأل عن المتاح في غرف سفرة</a>
+      </div>
+      <div class="products">
       <article class="card reveal">
         <div class="card-media">
           <span class="tag">صورة توضيحية</span>
-          <img src="img/p-sofa-green.webp" alt="كنبة قماش أخضر مع طاولة خشب" loading="lazy" width="900" height="675">
+          <img src="img/p-dining.webp" alt="طقم سفرة خشب زان — غرف سفرة" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">غرف سفرة</span>
+          <h3>طقم سفرة خشب زان</h3>
+          <p>طاولة سفرة خشبية مع كراسي منسجمة للاستخدام اليومي.</p>
+          <p class="spec">طاولة ١٦٠ سم + ٦ كراسي.</p>
+          <div class="price"><s>14,000</s><b>12,500</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="طقم سفرة خشب زان" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      <article class="card reveal" data-d="1">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-din2.webp" alt="سفرة كلاسيك بنجفة — غرف سفرة" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">غرف سفرة</span>
+          <h3>سفرة كلاسيك بنجفة</h3>
+          <p>طقم سفرة بطابع كلاسيكي وتفاصيل خشبية.</p>
+          <p class="spec">طاولة ٢٠٠ سم + ٨ كراسي.</p>
+          <div class="price"><s>22,000</s><b>19,800</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="سفرة كلاسيك بنجفة" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      <article class="card reveal" data-d="2">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-din3.webp" alt="سفرة بيضاء مودرن — غرف سفرة" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">غرف سفرة</span>
+          <h3>سفرة بيضاء مودرن</h3>
+          <p>طقم سفرة بخطوط بسيطة يناسب المساحات الحديثة.</p>
+          <p class="spec">طاولة ١٤٠ سم + ٤ كراسي.</p>
+          <div class="price"><s>12,800</s><b>11,600</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="سفرة بيضاء مودرن" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      </div>
+    </div>
+
+    <div class="cat-block reveal" data-catname="انتريهات">
+      <div class="cat-block-head">
+        <h3>انتريهات</h3>
+        <span>3 قطع</span>
+        <a class="cat-link js-wa" href="https://wa.me/201226126344" data-product="انتريهات">اسأل عن المتاح في انتريهات</a>
+      </div>
+      <div class="products">
+      <article class="card reveal">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/p-sofa-green.webp" alt="كنبة قماش مع طاولة خشب — انتريهات" loading="lazy" width="560" height="420">
         </div>
         <div class="card-body">
           <span class="card-cat">انتريهات</span>
           <h3>كنبة قماش مع طاولة خشب</h3>
           <p>طقم جلوس قماش بلون هادي مع طاولة خشب طبيعي.</p>
+          <p class="spec">كنبة ٣ مقاعد + ٢ فوتيه + طاولة.</p>
+          <div class="price"><s>16,500</s><b>14,900</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
           <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="كنبة قماش مع طاولة خشب" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
             استفسر عن هذه القطعة
           </a>
         </div>
       </article>
-
       <article class="card reveal" data-d="1">
         <div class="card-media">
           <span class="tag">صورة توضيحية</span>
-          <img src="img/p-kitchen.webp" alt="مطبخ بوحدات رمادية ووحدة جزيرة" loading="lazy" width="900" height="675">
+          <img src="img/cat-sofa.webp" alt="انتريه بيج بطابع دافي — انتريهات" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">انتريهات</span>
+          <h3>انتريه بيج بطابع دافي</h3>
+          <p>طقم جلوس بيج بخامات ناعمة ووسايد ديكور.</p>
+          <p class="spec">كنبة ٣ مقاعد + فوتيه + طاولة وسط.</p>
+          <div class="price"><s>18,000</s><b>16,200</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="انتريه بيج بطابع دافي" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      <article class="card reveal" data-d="2">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-liv3.webp" alt="انتريه بخامة غامقة — انتريهات" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">انتريهات</span>
+          <h3>انتريه بخامة غامقة</h3>
+          <p>طقم جلوس رمادي بمقاسات مريحة.</p>
+          <p class="spec">كنبة ٣ مقاعد + ٢ فوتيه.</p>
+          <div class="price"><s>15,400</s><b>13,900</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="انتريه بخامة غامقة" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      </div>
+    </div>
+
+    <div class="cat-block reveal" data-catname="ركنات">
+      <div class="cat-block-head">
+        <h3>ركنات</h3>
+        <span>3 قطع</span>
+        <a class="cat-link js-wa" href="https://wa.me/201226126344" data-product="ركنات">اسأل عن المتاح في ركنات</a>
+      </div>
+      <div class="products">
+      <article class="card reveal">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/cat-corner.webp" alt="ركنة جلد كونياك — ركنات" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">ركنات</span>
+          <h3>ركنة جلد كونياك</h3>
+          <p>ركنة جلدية بمساحة جلوس واسعة وسجادة منسجمة.</p>
+          <p class="spec">ركنة ٥ مقاعد + طاولة.</p>
+          <div class="price"><s>21,000</s><b>18,700</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="ركنة جلد كونياك" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      <article class="card reveal" data-d="1">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/p-lounge.webp" alt="ركنة بطابع هادي — ركنات" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">ركنات</span>
+          <h3>ركنة بطابع هادي</h3>
+          <p>ركنة بتصميم هادي تناسب الصالون أو غرفة المعيشة.</p>
+          <p class="spec">ركنة ٤ مقاعد + ٢ بوف.</p>
+          <div class="price"><s>19,500</s><b>17,400</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="ركنة بطابع هادي" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      <article class="card reveal" data-d="2">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-cor3.webp" alt="طقم جلوس ليلي — ركنات" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">ركنات</span>
+          <h3>طقم جلوس ليلي</h3>
+          <p>طقم جلوس بخامات غامقة وإضاءة دافئة.</p>
+          <p class="spec">كنبة ٣ مقاعد + ٢ فوتيه.</p>
+          <div class="price"><s>17,800</s><b>15,900</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="طقم جلوس ليلي" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      </div>
+    </div>
+
+    <div class="cat-block reveal" data-catname="مجالس">
+      <div class="cat-block-head">
+        <h3>مجالس</h3>
+        <span>3 قطع</span>
+        <a class="cat-link js-wa" href="https://wa.me/201226126344" data-product="مجالس">اسأل عن المتاح في مجالس</a>
+      </div>
+      <div class="products">
+      <article class="card reveal">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/p-chester.webp" alt="كنبة جلد تشيستر — مجالس" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">مجالس</span>
+          <h3>كنبة جلد تشيستر</h3>
+          <p>كنبة جلد بتصميم كلاسيكي وتفاصيل كابيتونيه.</p>
+          <p class="spec">كنبة ٣ مقاعد جلد طبيعي.</p>
+          <div class="price"><s>20,000</s><b>17,900</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="كنبة جلد تشيستر" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      <article class="card reveal" data-d="1">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-maj2.webp" alt="كرسي جلد بخشب طبيعي — مجالس" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">مجالس</span>
+          <h3>كرسي جلد بخشب طبيعي</h3>
+          <p>كرسي استرخاء بجلد وخشب طبيعي.</p>
+          <p class="spec">كرسي واحد + مسند قدم.</p>
+          <div class="price"><s>7,600</s><b>6,900</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="كرسي جلد بخشب طبيعي" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      <article class="card reveal" data-d="2">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-maj3.webp" alt="مجلس جلد كلاسيك — مجالس" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">مجالس</span>
+          <h3>مجلس جلد كلاسيك</h3>
+          <p>طقم مجلس جلد بتشطيب خشبي غامق.</p>
+          <p class="spec">كنبة + ٢ كرسي + طاولة.</p>
+          <div class="price"><s>24,000</s><b>21,500</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="مجلس جلد كلاسيك" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      </div>
+    </div>
+
+    <div class="cat-block reveal" data-catname="مطابخ">
+      <div class="cat-block-head">
+        <h3>مطابخ</h3>
+        <span>3 قطع</span>
+        <a class="cat-link js-wa" href="https://wa.me/201226126344" data-product="مطابخ">اسأل عن المتاح في مطابخ</a>
+      </div>
+      <div class="products">
+      <article class="card reveal">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/p-kitchen.webp" alt="مطبخ بوحدات رمادية — مطابخ" loading="lazy" width="560" height="420">
         </div>
         <div class="card-body">
           <span class="card-cat">مطابخ</span>
           <h3>مطبخ بوحدات رمادية</h3>
           <p>وحدات مطبخ بتشطيب رمادي وتنظيم عملي للمساحات.</p>
+          <p class="spec">مطبخ ٣ متر طول بوحدات علوية وسفلية.</p>
+          <div class="price"><s>38,000</s><b>34,000</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
           <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="مطبخ بوحدات رمادية" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
             استفسر عن هذه القطعة
           </a>
         </div>
       </article>
-
+      <article class="card reveal" data-d="1">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/cat-kitchen.webp" alt="مطبخ خشب فاتح — مطابخ" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">مطابخ</span>
+          <h3>مطبخ خشب فاتح</h3>
+          <p>مطبخ بتشطيب خشب فاتح ووحدة جزيرة.</p>
+          <p class="spec">مطبخ ٣.٥ متر + جزيرة.</p>
+          <div class="price"><s>42,000</s><b>37,500</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="مطبخ خشب فاتح" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
       <article class="card reveal" data-d="2">
         <div class="card-media">
           <span class="tag">صورة توضيحية</span>
-          <img src="img/p-lounge.webp" alt="طقم جلوس بإضاءة هادئة" loading="lazy" width="900" height="675">
+          <img src="img/g-kit3.webp" alt="وحدات تخزين للمطبخ — مطابخ" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">مطابخ</span>
+          <h3>وحدات تخزين للمطبخ</h3>
+          <p>وحدات تخزين وأرفف بتشطيب خشبي.</p>
+          <p class="spec">وحدة تخزين ٢ متر + أرفف.</p>
+          <div class="price"><s>12,900</s><b>11,700</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="وحدات تخزين للمطبخ" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      </div>
+    </div>
+
+    <div class="cat-block reveal" data-catname="أثاث مودرن">
+      <div class="cat-block-head">
+        <h3>أثاث مودرن</h3>
+        <span>3 قطع</span>
+        <a class="cat-link js-wa" href="https://wa.me/201226126344" data-product="أثاث مودرن">اسأل عن المتاح في أثاث مودرن</a>
+      </div>
+      <div class="products">
+      <article class="card reveal">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/cat-modern.webp" alt="طقم جلوس مودرن — أثاث مودرن" loading="lazy" width="560" height="420">
         </div>
         <div class="card-body">
           <span class="card-cat">أثاث مودرن</span>
           <h3>طقم جلوس مودرن</h3>
           <p>طقم جلوس بخطوط بسيطة يناسب المساحات الحديثة.</p>
+          <p class="spec">كنبة ٣ مقاعد + فوتيه.</p>
+          <div class="price"><s>13,900</s><b>12,400</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
           <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="طقم جلوس مودرن" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
             استفسر عن هذه القطعة
           </a>
         </div>
       </article>
+      <article class="card reveal" data-d="1">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-mod2.webp" alt="كرسي دائري مبطّن — أثاث مودرن" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">أثاث مودرن</span>
+          <h3>كرسي دائري مبطّن</h3>
+          <p>كرسي دائري بخامة ناعمة ولون فاتح.</p>
+          <p class="spec">كرسي واحد.</p>
+          <div class="price"><s>6,400</s><b>5,700</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="كرسي دائري مبطّن" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      <article class="card reveal" data-d="2">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-mod3.webp" alt="كرسي مودرن بلون جريء — أثاث مودرن" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">أثاث مودرن</span>
+          <h3>كرسي مودرن بلون جريء</h3>
+          <p>كرسي بتصميم بسيط يضيف لمسة لون للغرفة.</p>
+          <p class="spec">كرسي واحد بخشب طبيعي.</p>
+          <div class="price"><s>5,200</s><b>4,600</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="كرسي مودرن بلون جريء" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      </div>
+    </div>
+
+    <div class="cat-block reveal" data-catname="أثاث كلاسيك">
+      <div class="cat-block-head">
+        <h3>أثاث كلاسيك</h3>
+        <span>3 قطع</span>
+        <a class="cat-link js-wa" href="https://wa.me/201226126344" data-product="أثاث كلاسيك">اسأل عن المتاح في أثاث كلاسيك</a>
+      </div>
+      <div class="products">
+      <article class="card reveal">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-cla2.webp" alt="كرسي كلاسيك كابيتونيه — أثاث كلاسيك" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">أثاث كلاسيك</span>
+          <h3>كرسي كلاسيك كابيتونيه</h3>
+          <p>كرسي بقماش كابيتونيه وتفاصيل كلاسيكية.</p>
+          <p class="spec">كرسي واحد.</p>
+          <div class="price"><s>4,800</s><b>4,200</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="كرسي كلاسيك كابيتونيه" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      <article class="card reveal" data-d="1">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-cla3.webp" alt="طقم طاولات خشب متداخلة — أثاث كلاسيك" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">أثاث كلاسيك</span>
+          <h3>طقم طاولات خشب متداخلة</h3>
+          <p>طقم طاولات خشب بتشطيب طبيعي.</p>
+          <p class="spec">٣ طاولات متداخلة.</p>
+          <div class="price"><s>3,900</s><b>3,400</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="طقم طاولات خشب متداخلة" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      <article class="card reveal" data-d="2">
+        <div class="card-media">
+          <span class="tag">صورة توضيحية</span>
+          <img src="img/g-cla4.webp" alt="طاولة جانبية بإضاءة — أثاث كلاسيك" loading="lazy" width="560" height="420">
+        </div>
+        <div class="card-body">
+          <span class="card-cat">أثاث كلاسيك</span>
+          <h3>طاولة جانبية بإضاءة</h3>
+          <p>طاولة جانبية بخشب فاتح مع أباجورة.</p>
+          <p class="spec">طاولة واحدة + أباجورة.</p>
+          <div class="price"><s>3,200</s><b>2,750</b><span class="cur">جنيه</span><span class="sample">سعر تجريبي</span></div>
+          <a class="card-cta js-wa" href="https://wa.me/201226126344" data-product="طاولة جانبية بإضاءة" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23z"/></svg>
+            استفسر عن هذه القطعة
+          </a>
+        </div>
+      </article>
+      </div>
     </div>
 
     <p class="note">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
-      لا تُعرض أسعار على الموقع حاليًا. سعر أي قطعة وتوافرها يُعرف بالتواصل المباشر مع المعرض.
+      الصور والأسماء والأسعار كلها توضيحية للعرض، وبتتغير في مكان واحد. مفيش سعر أو خصم حقيقي على الموقع قبل ما المعرض يعتمده.
     </p>
   </div>
 </section>
@@ -537,6 +954,214 @@
   <span>واتساب</span>
 </a>
 
-<script src="js/main.js" defer></script>
+<script>
+/* معرض عرفة للأثاث — interactions
+   لا مكتبات خارجية. حركة خفيفة + روابط واتساب + فورم الاستفسار. */
+
+(function () {
+  'use strict';
+
+  var CONFIG = {
+    whatsapp: '201226126344',
+    phone: '+201226126344',
+    defaultMessage: 'مرحبًا معرض عرفة للأثاث، أريد الاستفسار عن المنتجات المتاحة والعروض.',
+    // ضع المعرّفات هنا بعد إنشاء الحملات — تُحمّل السكربتات فقط عند وجود قيمة.
+    gtmId: '',        // مثال: 'GTM-XXXXXX'
+    ga4Id: '',        // مثال: 'G-XXXXXXXXXX'
+    metaPixelId: ''   // مثال: '1234567890'
+  };
+
+  /* ---------- analytics layer ---------- */
+  window.dataLayer = window.dataLayer || [];
+  function track(event, params) {
+    window.dataLayer.push(Object.assign({ event: event }, params || {}));
+    if (typeof window.gtag === 'function' && CONFIG.ga4Id) {
+      window.gtag('event', event, params || {});
+    }
+    if (typeof window.fbq === 'function' && CONFIG.metaPixelId) {
+      var map = { PageView: 'PageView', WhatsAppClick: 'Contact', PhoneCallClick: 'Contact', LeadFormStart: 'InitiateCheckout', Lead: 'Lead' };
+      if (map[event]) window.fbq('track', map[event], params || {});
+    }
+  }
+  track('PageView', { page: location.pathname });
+
+  /* ---------- whatsapp links ---------- */
+  function waUrl(text) {
+    return 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(text);
+  }
+
+  function decorate() {
+    var links = document.querySelectorAll('.js-wa');
+    for (var i = 0; i < links.length; i++) {
+      var el = links[i];
+      var msg = CONFIG.defaultMessage;
+      var product = el.getAttribute('data-product');
+      if (product) {
+        msg = 'مرحبًا معرض عرفة للأثاث، أريد الاستفسار عن «' + product + '» ومعرفة سعره والمتاح منه.';
+      } else if (el.getAttribute('data-offer')) {
+        msg = 'مرحبًا معرض عرفة للأثاث، أريد معرفة العروض الحالية المتاحة.';
+      }
+      el.setAttribute('href', waUrl(msg));
+      el.setAttribute('target', '_blank');
+      el.setAttribute('rel', 'noopener');
+    }
+  }
+  decorate();
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (a.classList.contains('js-wa') || href.indexOf('wa.me') > -1) {
+      track('WhatsAppClick', {
+        link_text: (a.textContent || '').trim().slice(0, 60),
+        product: a.getAttribute('data-product') || undefined,
+        placement: a.closest('.hero') ? 'hero' : a.closest('.card') ? 'product_card' : a.closest('.fab') ? 'fab' : 'other'
+      });
+    } else if (href.indexOf('tel:') === 0) {
+      track('PhoneCallClick', { placement: a.closest('.topbar') ? 'topbar' : a.closest('.contact') ? 'contact' : 'other' });
+    }
+  });
+
+  /* ---------- header ---------- */
+  var header = document.getElementById('siteHeader');
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+
+  if (burger && mobileNav) {
+    burger.addEventListener('click', function () {
+      var open = mobileNav.classList.toggle('is-open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? 'إغلاق القائمة' : 'فتح القائمة');
+    });
+    mobileNav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        mobileNav.classList.remove('is-open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  var lastY = 0;
+  function onScroll() {
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if (header) header.classList.toggle('is-stuck', y > 8);
+    if (heroImg && !reduce && y < window.innerHeight * 1.2) {
+      heroImg.style.transform = 'scale(1.06) translateY(' + (y * 0.12).toFixed(1) + 'px)';
+    }
+    lastY = y;
+  }
+
+  /* ---------- reveal ---------- */
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items = document.querySelectorAll('.reveal');
+  var heroImg = document.querySelector('.hero-media img');
+
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- category links jump to their gallery ---------- */
+  var blocks = Array.prototype.slice.call(document.querySelectorAll('.cat-block'));
+
+  document.querySelectorAll('.cat').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var name = (link.getAttribute('data-cat') || '').trim();
+      if (!name) return;
+      var match = blocks.filter(function (b) { return b.getAttribute('data-catname') === name; })[0];
+      if (!match) return;
+      e.preventDefault();
+      match.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      match.classList.add('is-in');
+      window.dataLayer && window.dataLayer.push({ event: 'CategoryView', category: name });
+    });
+  });
+
+  /* ---------- lead form ---------- */
+  var form = document.getElementById('leadForm');
+  if (!form) return;
+
+  var ok = document.getElementById('formOk');
+  var okWa = document.getElementById('okWa');
+  var started = false;
+  var EG_PHONE = /^(?:\+?20|0)?1[0125][0-9]{8}$/;
+
+  function normalizePhone(raw) {
+    return (raw || '').replace(/[\s\-().]/g, '').replace(/^\+?20/, '0');
+  }
+
+  function setError(fieldId, on) {
+    var f = document.getElementById(fieldId);
+    if (f) f.classList.toggle('has-error', !!on);
+  }
+
+  form.addEventListener('focusin', function () {
+    if (!started) { started = true; track('LeadFormStart', {}); }
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var phoneRaw = form.phone.value.trim();
+    var phone = normalizePhone(phoneRaw);
+    var type = form.type.value;
+    var budget = form.budget.value;
+    var details = form.details.value.trim();
+
+    var bad = false;
+    if (name.length < 2) { setError('f-name', true); bad = true; } else { setError('f-name', false); }
+    if (!EG_PHONE.test(phoneRaw.replace(/[\s\-().]/g, ''))) { setError('f-phone', true); bad = true; } else { setError('f-phone', false); }
+    if (bad) {
+      var firstBad = form.querySelector('.has-error input, .has-error select');
+      if (firstBad) firstBad.focus();
+      return;
+    }
+
+    var lines = [
+      'مرحبًا معرض عرفة للأثاث، أريد طلب التواصل معي.',
+      '',
+      'الاسم: ' + name,
+      'رقم الهاتف: ' + phone,
+      type ? 'نوع الأثاث: ' + type : '',
+      budget ? 'الميزانية التقريبية: ' + budget : '',
+      details ? 'تفاصيل: ' + details : ''
+    ].filter(function (l) { return l !== ''; });
+
+    var text = lines.join('\n');
+    var url = waUrl(text);
+
+    // حفظ محلي احتياطي (لا يُرسل لخادم)
+    try {
+      var key = 'arafa_leads';
+      var all = JSON.parse(localStorage.getItem(key) || '[]');
+      all.push({ name: name, phone: phone, type: type, budget: budget, details: details, at: new Date().toISOString() });
+      localStorage.setItem(key, JSON.stringify(all.slice(-20)));
+    } catch (err) { /* التخزين المحلي قد يكون مقفول */ }
+
+    track('Lead', { furniture_type: type || 'غير محدد', has_budget: !!budget, has_details: !!details });
+
+    if (okWa) okWa.setAttribute('href', url);
+    if (ok) ok.classList.add('is-on');
+    window.open(url, '_blank', 'noopener');
+    form.reset();
+  });
+
+  var year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+})();
+</script>
 </body>
 </html>
